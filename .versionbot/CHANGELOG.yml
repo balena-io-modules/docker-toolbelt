@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update dependency @types/node to v22.20.6
+      hash: 1c17c114caee639df49287abfdedcd474deb7921
+      body: |
+        Update @types/node from 22.20.5 to 22.20.6
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+  version: 7.1.11
+  title: ""
+  date: 2026-11-28T08:02:17.555Z
+- commits:
     - subject: Update dependency rimraf to v6.1.4
       hash: 2679fde630b47fa938a014e6b54046d263df6031
       body: |

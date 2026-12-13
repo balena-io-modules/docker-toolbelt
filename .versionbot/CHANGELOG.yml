@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update dependency @types/node to v22.20.8
+      hash: 9231200c9466d1a614a7b0d38afe0f1a881c6a07
+      body: |
+        Update @types/node from 22.20.7 to 22.20.8
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+  version: 7.1.14
+  title: ""
+  date: 2026-12-13T12:02:40.284Z
+- commits:
     - subject: Update actions/setup-node digest to 8fccf15
       hash: 7abedc303fb2b04b360b87498073c74cc4be91ee
       body: |
